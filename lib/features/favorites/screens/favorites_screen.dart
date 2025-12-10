@@ -33,7 +33,7 @@ class FavoritesScreen extends StatelessWidget {
               trailing: Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  // UPDATE ✔
+                  // UPDATE 
                   IconButton(
                     icon: Icon(Icons.refresh, color: Colors.blue),
                     onPressed: () async {
@@ -50,7 +50,7 @@ class FavoritesScreen extends StatelessWidget {
                     },
                   ),
 
-                  // DELETE ✔
+                  // DELETE 
                   IconButton(
                     icon: Icon(Icons.delete, color: Colors.red),
                     onPressed: () {
